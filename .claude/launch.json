@@ -1,0 +1,24 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "colotwin",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "ColoTwin/app.py"
+      ],
+      "port": 5000
+    },
+    {
+      "name": "colotwin-demo",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "C:\\Users\\MVNSVA~1\\AppData\\Local\\Temp\\claude\\cd9c10f787968b13\\d548ed14-f884-4ce5-a163-462ce0d2d9db\\scratchpad\\demo_server.py",
+        "C:\\Users\\M V N S Vaidehi\\OneDrive\\Desktop\\COLOTWIN MINI PROJECT\\ColoTwin",
+        "C:\\Users\\MVNSVA~1\\AppData\\Local\\Temp\\claude\\cd9c10f787968b13\\d548ed14-f884-4ce5-a163-462ce0d2d9db\\scratchpad\\demo_data",
+        "C:\\Users\\MVNSVA~1\\AppData\\Local\\Temp\\claude\\cd9c10f787968b13\\d548ed14-f884-4ce5-a163-462ce0d2d9db\\scratchpad\\synthetic_pathology_report_014.txt"
+      ],
+      "port": 5070
+    }
+  ]
+}
